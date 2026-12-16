@@ -1,0 +1,342 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1200" width="1800" height="1200" role="img" aria-labelledby="posterTitle posterDesc">
+  <title id="posterTitle">长会话省流与落盘纪律 — LONG-SESSION HYGIENE</title>
+  <desc id="posterDesc">复古手绘档案与水彩墨线风格的 3:2 概念海报，展现长会话从左侧缠绕回环经过中央黄铜与深橄榄绿控制堰，转化为右侧清晰航道与四条硬约束的连续叙事。</desc>
+
+  <style>
+    @keyframes washBreath {
+      0%, 100% { opacity: 0.78; }
+      50% { opacity: 1; }
+    }
+    .wash-anim-a { animation: washBreath 7s ease-in-out infinite; }
+    .wash-anim-b { animation: washBreath 6.2s ease-in-out 1.5s infinite; }
+    .wash-anim-c { animation: washBreath 7.6s ease-in-out 3s infinite; }
+
+    @keyframes chaosSurge {
+      0% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: -520; }
+    }
+    @keyframes chaosSurgeFast {
+      0% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: -740; }
+    }
+    .chaos-flow-1 {
+      stroke-dasharray: 260 40 140 35;
+      animation: chaosSurge 9.5s linear infinite;
+    }
+    .chaos-flow-2 {
+      stroke-dasharray: 200 36 120 30;
+      animation: chaosSurgeFast 8s linear infinite;
+    }
+    .chaos-flow-3 {
+      stroke-dasharray: 150 28 95 25;
+      animation: chaosSurge 11s linear infinite;
+    }
+
+    @keyframes speckFloat {
+      0%, 100% { transform: translateY(0px); opacity: 0.45; }
+      50% { transform: translateY(-6px); opacity: 0.88; }
+    }
+    .speck-float-1 { animation: speckFloat 5s ease-in-out infinite; }
+    .speck-float-2 { animation: speckFloat 6.2s ease-in-out 1.8s infinite; }
+
+    @keyframes bafflePulse {
+      0%, 100% { opacity: 0.72; }
+      50% { opacity: 1; }
+    }
+    .baffle-pulse-1 { animation: bafflePulse 3.6s ease-in-out 0s infinite; }
+    .baffle-pulse-2 { animation: bafflePulse 3.6s ease-in-out 0.5s infinite; }
+    .baffle-pulse-3 { animation: bafflePulse 3.6s ease-in-out 1s infinite; }
+    .baffle-pulse-4 { animation: bafflePulse 3.6s ease-in-out 1.5s infinite; }
+    .baffle-pulse-5 { animation: bafflePulse 3.6s ease-in-out 2s infinite; }
+
+    @keyframes channelFlow {
+      0% { stroke-dashoffset: 360; }
+      100% { stroke-dashoffset: 0; }
+    }
+    .channel-flow-1 {
+      stroke-dasharray: 72 108;
+      animation: channelFlow 4.2s linear infinite;
+    }
+    .channel-flow-2 {
+      stroke-dasharray: 72 108;
+      animation: channelFlow 4.2s linear 1.05s infinite;
+    }
+    .channel-flow-3 {
+      stroke-dasharray: 72 108;
+      animation: channelFlow 4.2s linear 2.1s infinite;
+    }
+    .channel-flow-4 {
+      stroke-dasharray: 72 108;
+      animation: channelFlow 4.2s linear 3.15s infinite;
+    }
+
+    @keyframes anchorPulse {
+      0% { r: 10; opacity: 0.85; }
+      100% { r: 28; opacity: 0; }
+    }
+    .anchor-ring-1 { animation: anchorPulse 3.2s ease-out infinite; }
+    .anchor-ring-2 { animation: anchorPulse 3.2s ease-out 1.6s infinite; }
+  </style>
+
+  <defs>
+    <linearGradient id="parchmentBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6F1E4" />
+      <stop offset="55%" stop-color="#EAE3D2" />
+      <stop offset="100%" stop-color="#DFD5BE" />
+    </linearGradient>
+
+    <radialGradient id="leftWash" cx="23%" cy="54%" r="35%">
+      <stop offset="0%" stop-color="#262925" stop-opacity="0.30" />
+      <stop offset="58%" stop-color="#3D4A3A" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#EAE3D2" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="centerGlow" cx="50%" cy="54%" r="24%">
+      <stop offset="0%" stop-color="#B5945B" stop-opacity="0.28" />
+      <stop offset="60%" stop-color="#3D4A3A" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#EAE3D2" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="rightWash" cx="77%" cy="54%" r="35%">
+      <stop offset="0%" stop-color="#3D4A3A" stop-opacity="0.22" />
+      <stop offset="68%" stop-color="#B5945B" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#EAE3D2" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="brassBaffle" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#755C30" />
+      <stop offset="35%" stop-color="#B5945B" />
+      <stop offset="65%" stop-color="#DFC27E" />
+      <stop offset="100%" stop-color="#614B26" />
+    </linearGradient>
+
+    <linearGradient id="goldChannel" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9A783B" />
+      <stop offset="55%" stop-color="#B5945B" />
+      <stop offset="100%" stop-color="#DFC27E" />
+    </linearGradient>
+
+    <filter id="paperGrain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.76" numOctaves="3" seed="17" result="grain" />
+      <feColorMatrix type="matrix" values="0 0 0 0 0.24  0 0 0 0 0.20  0 0 0 0 0.15  0 0 0 0.045 0" in="grain" result="tinted" />
+      <feComposite in="tinted" in2="SourceGraphic" operator="over" />
+    </filter>
+
+    <filter id="inkStrokeEdge" x="-6%" y="-6%" width="112%" height="112%">
+      <feTurbulence type="turbulence" baseFrequency="0.022" numOctaves="2" seed="9" result="turb" />
+      <feDisplacementMap in="SourceGraphic" in2="turb" scale="3.2" xChannelSelector="R" yChannelSelector="G" />
+    </filter>
+
+    <path id="rightPath1" d="M 1000,484 L 1215,484 C 1295,484 1345,556 1425,556 L 1742,556" />
+    <path id="rightPath2" d="M 1000,536 L 1205,536 C 1275,536 1320,584 1395,584 L 1742,584" />
+    <path id="rightPath3" d="M 1000,664 L 1205,664 C 1275,664 1320,616 1395,616 L 1742,616" />
+    <path id="rightPath4" d="M 1000,716 L 1215,716 C 1295,716 1345,644 1425,644 L 1742,644" />
+  </defs>
+
+  <g id="layer-backdrop">
+    <rect x="0" y="0" width="1800" height="1200" fill="url(#parchmentBg)" />
+    <ellipse class="wash-anim-a" cx="400" cy="620" rx="440" ry="260" fill="url(#leftWash)" />
+    <ellipse class="wash-anim-b" cx="900" cy="615" rx="330" ry="240" fill="url(#centerGlow)" />
+    <ellipse class="wash-anim-c" cx="1390" cy="615" rx="430" ry="230" fill="url(#rightWash)" />
+    <rect x="0" y="0" width="1800" height="1200" fill="transparent" filter="url(#paperGrain)" />
+    <rect x="28" y="24" width="1744" height="1152" fill="none" stroke="#857B65" stroke-width="1.5" />
+    <rect x="35" y="31" width="1730" height="1138" fill="none" stroke="#B5945B" stroke-width="0.8" />
+  </g>
+
+  <g id="layer-left-chaos" filter="url(#inkStrokeEdge)">
+    <path d="M 36,535 C 195,435 315,745 485,555 C 605,425 695,685 795,590" fill="none" stroke="#3D4A3A" stroke-width="46" stroke-opacity="0.16" stroke-linecap="round" />
+    <path d="M 36,660 C 185,780 355,415 525,635 C 645,765 715,505 795,612" fill="none" stroke="#262925" stroke-width="38" stroke-opacity="0.14" stroke-linecap="round" />
+
+    
+    <path d="M 36,505 C 125,415 215,435 262,528 C 309,621 175,705 142,612 C 109,519 268,402 388,492 C 508,582 412,742 318,672 C 224,602 362,442 520,492 C 642,530 692,642 795,578" fill="none" stroke="#262925" stroke-width="4.5" stroke-opacity="0.32" />
+    <path d="M 36,618 C 142,718 282,692 318,590 C 354,488 212,412 182,508 C 152,604 326,738 458,638 C 590,538 492,398 402,472 C 312,546 448,702 608,638 C 702,600 745,528 795,552" fill="none" stroke="#3D4A3A" stroke-width="4" stroke-opacity="0.30" />
+
+    
+    <path class="chaos-flow-1" d="M 36,505 C 125,415 215,435 262,528 C 309,621 175,705 142,612 C 109,519 268,402 388,492 C 508,582 412,742 318,672 C 224,602 362,442 520,492 C 642,530 692,642 795,578" fill="none" stroke="#262925" stroke-width="6.5" stroke-opacity="0.92" stroke-linecap="round" />
+    <path class="chaos-flow-2" d="M 36,618 C 142,718 282,692 318,590 C 354,488 212,412 182,508 C 152,604 326,738 458,638 C 590,538 492,398 402,472 C 312,546 448,702 608,638 C 702,600 745,528 795,552" fill="none" stroke="#3D4A3A" stroke-width="5.5" stroke-opacity="0.88" stroke-linecap="round" />
+    <path class="chaos-flow-3" d="M 36,568 C 165,558 208,388 335,432 C 462,476 382,688 272,655 C 162,622 258,430 438,452 C 618,474 562,702 452,690 C 342,678 468,512 648,525 C 725,530 765,588 795,605" fill="none" stroke="#262925" stroke-width="4.5" stroke-opacity="0.92" stroke-linecap="round" />
+    <path d="M 62,695 C 178,772 338,752 390,625 C 442,498 278,375 218,468 C 158,561 338,768 518,675 C 655,602 692,462 795,518" fill="none" stroke="#3D4A3A" stroke-width="4" stroke-opacity="0.72" />
+
+    <g fill="#262925">
+      <circle class="speck-float-1" cx="152" cy="412" r="3.5" />
+      <circle class="speck-float-2" cx="292" cy="386" r="4" />
+      <circle class="speck-float-1" cx="442" cy="408" r="3" />
+      <circle class="speck-float-2" cx="138" cy="730" r="4.5" />
+      <circle class="speck-float-1" cx="242" cy="758" r="3.5" />
+      <circle class="speck-float-2" cx="372" cy="748" r="4" />
+      <circle class="speck-float-1" cx="672" cy="710" r="4.5" />
+    </g>
+    <path class="speck-float-1" d="M 110,455 Q 135,445 162,456 M 115,466 Q 138,458 156,467" fill="none" stroke="#262925" stroke-width="1.4" opacity="0.65" />
+    <path class="speck-float-2" d="M 480,388 Q 505,378 532,389 M 486,399 Q 508,392 526,400" fill="none" stroke="#262925" stroke-width="1.4" opacity="0.65" />
+  </g>
+
+  <g id="layer-center-weir">
+    <polygon points="772,452 800,422 800,778 772,748" fill="#B5945B" fill-opacity="0.45" stroke="#262925" stroke-width="2" />
+    <rect x="800" y="415" width="24" height="370" fill="#EAE3D2" stroke="#262925" stroke-width="2.2" />
+    <rect x="824" y="444" width="152" height="312" fill="#3D4A3A" stroke="#262925" stroke-width="2.5" />
+
+    <rect class="baffle-pulse-1" x="836" y="450" width="10" height="300" fill="url(#brassBaffle)" stroke="#262925" stroke-width="1.4" />
+    <rect class="baffle-pulse-2" x="860" y="426" width="10" height="348" fill="url(#brassBaffle)" stroke="#262925" stroke-width="1.4" />
+    <rect class="baffle-pulse-3" x="895" y="426" width="10" height="348" fill="url(#brassBaffle)" stroke="#262925" stroke-width="1.4" />
+    <rect class="baffle-pulse-4" x="930" y="426" width="10" height="348" fill="url(#brassBaffle)" stroke="#262925" stroke-width="1.4" />
+    <rect class="baffle-pulse-5" x="954" y="450" width="10" height="300" fill="url(#brassBaffle)" stroke="#262925" stroke-width="1.4" />
+
+    <rect x="824" y="544" width="152" height="112" fill="#EAE3D2" stroke="#262925" stroke-width="2.2" />
+    <g fill="#262925">
+      <rect x="838" y="558" width="52" height="9" />
+      <rect x="838" y="575" width="52" height="9" />
+      <rect x="838" y="592" width="52" height="9" />
+      <rect x="838" y="609" width="52" height="9" />
+      <rect x="838" y="626" width="52" height="9" />
+      <rect x="910" y="558" width="52" height="9" />
+      <rect x="910" y="575" width="52" height="9" />
+      <rect x="910" y="592" width="52" height="9" />
+      <rect x="910" y="609" width="52" height="9" />
+      <rect x="910" y="626" width="52" height="9" />
+    </g>
+
+    <line x1="824" y1="494" x2="976" y2="494" stroke="#B5945B" stroke-width="3.2" />
+    <line x1="824" y1="706" x2="976" y2="706" stroke="#B5945B" stroke-width="3.2" />
+
+    <rect x="976" y="415" width="24" height="370" fill="#EAE3D2" stroke="#262925" stroke-width="2.2" />
+    <polygon points="1000,446 1028,470 1028,730 1000,754" fill="#B5945B" fill-opacity="0.45" stroke="#262925" stroke-width="2" />
+  </g>
+
+  <g id="layer-right-ordered">
+    <path d="M 1028,480 L 1220,480 C 1300,480 1350,552 1430,552 L 1756,552 L 1756,648 L 1430,648 C 1350,648 1300,720 1220,720 L 1028,720 Z" fill="#3D4A3A" fill-opacity="0.18" />
+
+    <use href="#rightPath1" fill="none" stroke="#262925" stroke-width="14" stroke-linecap="round" />
+    <use href="#rightPath1" fill="none" stroke="#3D4A3A" stroke-width="8" />
+    <use href="#rightPath1" class="channel-flow-1" fill="none" stroke="url(#goldChannel)" stroke-width="3.8" stroke-linecap="round" />
+
+    <use href="#rightPath2" fill="none" stroke="#262925" stroke-width="14" stroke-linecap="round" />
+    <use href="#rightPath2" fill="none" stroke="#3D4A3A" stroke-width="8" />
+    <use href="#rightPath2" class="channel-flow-2" fill="none" stroke="url(#goldChannel)" stroke-width="3.8" stroke-linecap="round" />
+
+    <use href="#rightPath3" fill="none" stroke="#262925" stroke-width="14" stroke-linecap="round" />
+    <use href="#rightPath3" fill="none" stroke="#3D4A3A" stroke-width="8" />
+    <use href="#rightPath3" class="channel-flow-3" fill="none" stroke="url(#goldChannel)" stroke-width="3.8" stroke-linecap="round" />
+
+    <use href="#rightPath4" fill="none" stroke="#262925" stroke-width="14" stroke-linecap="round" />
+    <use href="#rightPath4" fill="none" stroke="#3D4A3A" stroke-width="8" />
+    <use href="#rightPath4" class="channel-flow-4" fill="none" stroke="url(#goldChannel)" stroke-width="3.8" stroke-linecap="round" />
+
+    
+    <g>
+      <circle r="4.8" fill="#DFC27E" stroke="#262925" stroke-width="1.4">
+        <animateMotion dur="4.2s" repeatCount="indefinite">
+          <mpath href="#rightPath1" />
+        </animateMotion>
+      </circle>
+      <circle r="4.8" fill="#DFC27E" stroke="#262925" stroke-width="1.4">
+        <animateMotion dur="4.2s" begin="1.05s" repeatCount="indefinite">
+          <mpath href="#rightPath2" />
+        </animateMotion>
+      </circle>
+      <circle r="4.8" fill="#DFC27E" stroke="#262925" stroke-width="1.4">
+        <animateMotion dur="4.2s" begin="2.1s" repeatCount="indefinite">
+          <mpath href="#rightPath3" />
+        </animateMotion>
+      </circle>
+      <circle r="4.8" fill="#DFC27E" stroke="#262925" stroke-width="1.4">
+        <animateMotion dur="4.2s" begin="3.15s" repeatCount="indefinite">
+          <mpath href="#rightPath4" />
+        </animateMotion>
+      </circle>
+    </g>
+
+    <path d="M 1110,536 C 1138,536 1148,472 1172,472" fill="none" stroke="#262925" stroke-width="2.4" stroke-dasharray="5 3" />
+    <line x1="1166" y1="464" x2="1178" y2="480" stroke="#262925" stroke-width="2.4" />
+    <line x1="1178" y1="464" x2="1166" y2="480" stroke="#262925" stroke-width="2.4" />
+
+    <g fill="#B5945B" stroke="#262925" stroke-width="1.2">
+      <rect x="1132" y="456" width="6" height="12" rx="1" />
+      <rect x="1144" y="456" width="6" height="12" rx="1" />
+      <rect x="1156" y="456" width="6" height="12" rx="1" />
+      <rect x="1555" y="528" width="6" height="12" rx="1" />
+      <rect x="1567" y="528" width="6" height="12" rx="1" />
+      <rect x="1579" y="528" width="6" height="12" rx="1" />
+      <rect x="1591" y="528" width="6" height="12" rx="1" />
+      <rect x="1555" y="662" width="6" height="12" rx="1" />
+      <rect x="1567" y="662" width="6" height="12" rx="1" />
+      <rect x="1579" y="662" width="6" height="12" rx="1" />
+    </g>
+
+    <g transform="translate(1742, 600)">
+      <line x1="0" y1="-64" x2="0" y2="64" stroke="#262925" stroke-width="2.5" />
+      <circle class="anchor-ring-1" cx="0" cy="0" r="10" fill="none" stroke="#B5945B" stroke-width="2" />
+      <circle class="anchor-ring-2" cx="0" cy="0" r="10" fill="none" stroke="#3D4A3A" stroke-width="1.6" />
+      <circle cx="0" cy="0" r="10" fill="#B5945B" stroke="#262925" stroke-width="2" />
+      <circle cx="0" cy="0" r="4" fill="#262925" />
+    </g>
+  </g>
+
+  <g id="layer-leaders" fill="none" stroke="#262925" stroke-width="1.6">
+    <polyline points="410,365 390,365 342,438" />
+    <circle cx="342" cy="438" r="3.5" fill="#262925" />
+    <polyline points="495,432 475,432 422,508" />
+    <circle cx="422" cy="508" r="3.5" fill="#262925" />
+    <polyline points="248,842 228,842 202,756" />
+    <circle cx="202" cy="756" r="3.5" fill="#262925" />
+    <polyline points="432,792 412,792 388,738" />
+    <circle cx="388" cy="738" r="3.5" fill="#262925" />
+
+    <polyline points="1310,378 1290,378 1212,484" />
+    <circle cx="1212" cy="484" r="3.5" fill="#262925" />
+    <polyline points="1372,442 1352,442 1288,554" />
+    <circle cx="1288" cy="554" r="3.5" fill="#262925" />
+    <polyline points="1420,735 1400,735 1335,642" />
+    <circle cx="1335" cy="642" r="3.5" fill="#262925" />
+    <polyline points="1342,812 1322,812 1265,716" />
+    <circle cx="1265" cy="716" r="3.5" fill="#262925" />
+  </g>
+
+  <g id="layer-typography" fill="#262925" font-family="'Noto Sans SC', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Georgia, 'Times New Roman', serif">
+    <text x="900" y="106" text-anchor="middle" font-size="62" font-weight="800" letter-spacing="3">长会话省流与落盘纪律</text>
+    <text x="900" y="152" text-anchor="middle" font-size="34" font-weight="700" letter-spacing="4">LONG-SESSION HYGIENE</text>
+
+    <text x="900" y="198" text-anchor="middle" font-size="22" font-weight="600" letter-spacing="0.5">让 Agent 少做无效工作，让每一段进度都能恢复。</text>
+    <text x="900" y="226" text-anchor="middle" font-size="18.5" font-weight="400" fill="#3D4A3A">Reduce wasted work. Preserve progress. Resume with confidence.</text>
+
+    <text x="345" y="294" text-anchor="middle" font-size="30" font-weight="700">未使用 Skill</text>
+    <text x="345" y="322" text-anchor="middle" font-size="18" font-weight="600" letter-spacing="1.5" fill="#3D4A3A">WITHOUT THE SKILL</text>
+
+    <g font-size="19" font-weight="700">
+      <text x="420" y="362">重复读取</text>
+      <text x="420" y="384" font-size="15.5" font-weight="400" fill="#3D4A3A">Repeated Reads</text>
+
+      <text x="505" y="429">任务范围膨胀</text>
+      <text x="505" y="451" font-size="15.5" font-weight="400" fill="#3D4A3A">Scope Creep</text>
+
+      <text x="258" y="839">上下文膨胀</text>
+      <text x="258" y="861" font-size="15.5" font-weight="400" fill="#3D4A3A">Context Bloat</text>
+
+      <text x="442" y="789">无效工具调用</text>
+      <text x="442" y="811" font-size="15.5" font-weight="400" fill="#3D4A3A">Unnecessary Tool Calls</text>
+    </g>
+
+    <text x="900" y="346" text-anchor="middle" font-size="26" font-weight="700" letter-spacing="1">长会话省流与落盘纪律</text>
+    <text x="900" y="374" text-anchor="middle" font-size="16" font-weight="600" letter-spacing="2" fill="#3D4A3A">FILTER · CONTROL · CIRCUIT BREAK · PERSIST</text>
+
+    <text x="1455" y="294" text-anchor="middle" font-size="30" font-weight="700">启用 Skill 后</text>
+    <text x="1455" y="322" text-anchor="middle" font-size="18" font-weight="600" letter-spacing="1.5" fill="#3D4A3A">WITH THE SKILL</text>
+
+    <g font-size="19" font-weight="700">
+      <text x="1320" y="375">最多 10 次工具调用</text>
+      <text x="1320" y="397" font-size="15.5" font-weight="400" fill="#3D4A3A">Maximum 10 Tool Calls</text>
+
+      <text x="1382" y="439">连续失败两次即停止</text>
+      <text x="1382" y="461" font-size="15.5" font-weight="400" fill="#3D4A3A">Stop After Two Consecutive Failures</text>
+
+      <text x="1430" y="732">长输出默认截断</text>
+      <text x="1430" y="754" font-size="15.5" font-weight="400" fill="#3D4A3A">Truncate Long Outputs by Default</text>
+
+      <text x="1352" y="809">关键进度持久化</text>
+      <text x="1352" y="831" font-size="15.5" font-weight="400" fill="#3D4A3A">Persist Critical Progress</text>
+    </g>
+
+    <line x1="360" y1="1086" x2="1440" y2="1086" stroke="#857B65" stroke-width="1.1" />
+    <text x="900" y="1118" text-anchor="middle" font-size="21" font-weight="700">减少无效消耗，避免重复劳动，让任务能够安全接续。</text>
+    <text x="900" y="1146" text-anchor="middle" font-size="17.5" font-weight="400" fill="#3D4A3A">Reduce wasted effort, prevent redundant work, and preserve continuity.</text>
+  </g>
+</svg>
