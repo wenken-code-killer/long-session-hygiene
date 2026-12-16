@@ -78,3 +78,19 @@ Skill folders, tool names, and `/compact` differ by platform. The core rules do 
 本仓库以 [MIT License](LICENSE) 发布。可以复制、修改和再分发，保留版权声明即可。
 
 This repository is released under the [MIT License](LICENSE). You may copy, modify, and redistribute it if you keep the copyright notice.
+
+## 使用免责
+
+## Disclaimer
+
+本技能按现状提供，不附带任何保证。作者和贡献者不承担使用本技能所产生的后果，包括任务没有完成、工具调用超过 10 次、上下文丢失、费用、文件或数据损坏，以及其他直接或间接损失。
+
+This skill is provided as is, without warranty. The authors and contributors are not liable for consequences of using it, including unfinished work, more than 10 tool calls, lost context, cost, damaged files or data, and any other direct or indirect loss.
+
+10 次工具上限、失败即停和落盘，都是写给模型遵守的纪律。平台、操作系统和模型服务不会替你强制执行。启用本技能不表示任务一定做完，也不表示输出一定正确。
+
+The 10-call ceiling, the stop-after-failure rule, and the persist step are disciplines for the model to follow. The platform, the operating system, and the model provider do not enforce them for you. Enabling this skill does not mean a task will be finished, and it does not mean the output will be correct.
+
+使用前请自行保存重要工作，并自行核对结果。法律上的免责条款以 [LICENSE](LICENSE) 中的 “AS IS” 与责任限制原文为准。
+
+Save important work before use, and check the results yourself. The legal disclaimer is the “AS IS” warranty and limitation of liability in [LICENSE](LICENSE).
