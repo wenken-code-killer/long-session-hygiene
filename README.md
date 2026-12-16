@@ -34,6 +34,7 @@ Open [poster.svg](poster.svg) in a browser to see the animated original.
 long-session-hygiene/
 ├── SKILL.md
 ├── README.md
+├── LICENSE
 ├── poster.svg
 └── templates/
     └── task-ledger.md
@@ -43,6 +44,7 @@ long-session-hygiene/
 | --- | --- |
 | `SKILL.md` | 执行规则。智能体加载的是这一份。 / The rules the agent loads. |
 | `README.md` | 给人看的说明，含这张海报。 / This reading guide, including the poster. |
+| `LICENSE` | MIT 许可证。 / The MIT License. |
 | `poster.svg` | 概念海报原图。 / The concept poster. |
 | `templates/task-ledger.md` | 停下来之前可填写的短任务记录。 / A short task ledger to fill before stopping. |
 
@@ -68,3 +70,11 @@ Skill folders, tool names, and `/compact` differ by platform. The core rules do 
 - 同一方案连续失败两次即停止，换办法前先问。 / Stop after two consecutive failures on the same approach. Ask before trying a new strategy.
 - 重要进度写入工作区，不以聊天记录为唯一账本。 / Persist important progress in the workspace. Chat history is not the only ledger.
 - 完成或停止后，三行交接并等待用户指令：改过的文件、还没做的、下一步只做一件什么。 / After completion or any stop, hand off in three lines and wait: changed files, what is not done, and one next action.
+
+## 许可证
+
+## License
+
+本仓库以 [MIT License](LICENSE) 发布。可以复制、修改和再分发，保留版权声明即可。
+
+This repository is released under the [MIT License](LICENSE). You may copy, modify, and redistribute it if you keep the copyright notice.
